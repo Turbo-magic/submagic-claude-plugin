@@ -1,0 +1,15 @@
+{
+  "name": "submagic",
+  "description": "Submagic for Claude",
+  "owner": {
+    "name": "Submagic",
+    "email": "support@submagic.co"
+  },
+  "plugins": [
+    {
+      "name": "submagic",
+      "source": "./",
+      "description": "Caption videos, turn YouTube videos into short clips, follow your brand and see how your posts perform with Submagic."
+    }
+  ]
+}
