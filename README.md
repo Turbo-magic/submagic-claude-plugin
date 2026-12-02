@@ -30,6 +30,14 @@ claude plugin install submagic@submagic
 
 Claude Code asks you to sign in to Submagic the first time a tool is used (run `/mcp` to see the connection).
 
+The same repository is also a Cursor plugin and a Gemini CLI extension, with the same connector. In Gemini CLI:
+
+```bash
+gemini extensions install https://github.com/Turbo-magic/submagic-claude-plugin
+```
+
+Then run `/mcp auth submagic` in Gemini CLI to sign in with your Submagic account.
+
 ## What it sends and stores
 
 The plugin has no code of its own: it is instructions and one connector setting, and it stores nothing. Everything it does goes through the Submagic connector at `https://api.submagic.co/mcp`, after you sign in with your Submagic account.
