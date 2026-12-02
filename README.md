@@ -1,19 +1,21 @@
 # Submagic for Claude
 
-Caption videos, turn YouTube videos into short clips, follow your brand and see how your posts perform, from a conversation, with your Submagic account.
+Iris, Submagic's AI video editor, edits your raw video from A to Z in the style you pick, and changes anything you ask in plain words. Send a talking video and pick a style: she cuts the pauses, writes the hook, and adds captions, zooms, b-roll, music and sound effects. Then ask for any change ("make the intro punchier", "swap that b-roll", "bigger captions") and she edits it again.
+
+The plugin also adds viral captions to any video, turns long videos into short clips, keeps your videos on brand, publishes them to your socials and reports how they performed, all from a conversation, with your Submagic account.
 
 The plugin connects Claude to Submagic and adds skills that teach it how to use Submagic well. Claude picks the right one from what you ask, so you never have to name it.
 
 | Skill | What it does |
 | --- | --- |
+| `edit-with-iris` | Has Iris, Submagic's AI video editor, edit a video from a link in the style you pick, or asks her for changes to a video she edited (music, b-roll, captions, cuts and more), then hands back the file. |
 | `caption-video` | Adds animated captions to a video you share as a link, or send from your device, and hands back the finished file. It also changes and re-exports a project that exists. |
 | `repurpose-youtube` | Turns a YouTube video into several short clips with Magic Clips. |
 | `brand-consistency` | Reads your brand kit and keeps your videos on brand, and says what it could and could not match. |
 | `weekly-performance-report` | Reports how your published videos performed against the previous period. |
 | `publish-to-social` | Posts an exported video to your connected social accounts, only when you ask. |
-| `edit-with-iris` | Has Iris, Submagic's editing assistant, edit a video from a link in one of her templates, or asks her for changes to a video she edited (music, b-roll, captions, cuts and more), then hands back the file. |
 
-Try it with a prompt such as "Add captions to this video: https://example.com/clip.mp4", "Turn this YouTube video into short clips" or "How did my videos perform this week?".
+Try it with a prompt such as "Have Iris edit this video: https://example.com/clip.mp4", "Add captions to this video: https://example.com/clip.mp4", "Turn this YouTube video into short clips" or "How did my videos perform this week?".
 
 ## Install
 

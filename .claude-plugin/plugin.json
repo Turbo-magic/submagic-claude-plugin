@@ -1,8 +1,8 @@
 {
   "name": "submagic",
   "displayName": "Submagic",
-  "version": "1.0.0",
-  "description": "Caption videos, turn YouTube videos into short clips, follow your brand and see how your posts perform, with the Submagic connector and the skills that use it.",
+  "version": "1.0.1",
+  "description": "Iris, Submagic's AI video editor, edits your raw video from A to Z in the style you pick, and changes anything you ask in plain words. Plus viral captions, short clips from long videos, and publishing to your socials.",
   "author": {
     "name": "Submagic",
     "email": "support@submagic.co",
@@ -11,6 +11,8 @@
   "homepage": "https://www.submagic.co",
   "license": "MIT",
   "keywords": [
+    "AI video editor",
+    "Iris",
     "captions",
     "subtitles",
     "video editing",
