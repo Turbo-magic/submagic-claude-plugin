@@ -13,11 +13,15 @@ Iris needs the video: a video attached to this chat that the chat app passes to 
 
 1. `list_iris_templates`, and let the user pick a style: chats that show apps show them as a gallery of clips; elsewhere give a few names with their one-line description and `previewUrl`. Ask about the frame (`ratio`, 9:16 by default) only if they mention one.
 2. An Iris edit spends credits as in the Submagic app, 20 for every started 3 minutes of video. Call `get_account` first, and tell the user if the balance looks short.
-3. `start_iris_edit` once, with the link and the template's `id`. A retry starts and charges another edit, so never call it twice for one video. For a file on the user's device, call `create_upload_link` with `iris` (the template's `id` and the same switches) instead, give the user its `uploadUrl`, then `wait_for_upload`, which starts the edit when the video arrives. The link takes videos up to 6 minutes.
+3. `start_iris_edit` once, with the link and the template's `id`. A retry starts and charges another edit, so never call it twice for one video. For a file on the user's device, call `create_upload_link` with `iris` (the template's `id` and the same switches) instead, give the user its `uploadUrl` (or, if the file is on a computer where you can run commands, run its `fileUploadCommand` with the file's path yourself), then `wait_for_upload`, which starts the edit when the video arrives. The link takes videos up to 6 minutes.
 4. Tell the user the edit usually takes about a quarter of an hour, then let it run. In a chat that shows Submagic's cards, a live card shows Iris's steps and plays the edit when it is ready, with a way to ask her for changes or export it. When the user asks how it is going, or in a chat without cards, `wait_for_project` with the returned `id` returns `irisProgress` (her step, how long it has run, how long an edit usually takes) while she works, and the finished edit once she is done. `stillProcessing: true` is not a failure.
 5. `status: failed` comes with a `failureReason` (a video over 6 minutes, for one): tell the user. A refusal from `start_iris_edit` says why (no Iris on the account, its free edit already used, the month's Iris edits used, not enough credits): tell the user as it is.
 
 When the edit is done, give the user the project link (`dashboardUrl`) to watch it. Change it below, or get the file as in "The video".
+
+## A template from a reel
+
+When the user wants their videos edited like a reel they like, `create_iris_template` makes a template of their own from it: a public Instagram reel or post, or a YouTube Short. It spends 4 credits (refunded if it fails), so check `get_account` first and call it once per reel. Iris needs a few minutes to study the reel; `get_iris_template` says when it is ready, and it then shows in `list_iris_templates` as `saved`, ready for `start_iris_edit`.
 
 ## Find the project to change
 
