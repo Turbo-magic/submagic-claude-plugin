@@ -5,7 +5,7 @@ description: Have Iris, Submagic's editing assistant, edit a video from a link i
 
 # Edit with Iris
 
-Iris is Submagic's editing assistant. From a talking video up to 6 minutes long she makes a finished short-form edit in one of her templates, and she changes the edits she made. A project she edited shows an `aiEditTemplate` starting with `ref:` in `get_project`. She does not change other projects; for captions alone, use the `caption-video` skill. She edits the user's own footage and does not make AI-generated video.
+Iris is Submagic's editing assistant. From a talking video up to 6 minutes long, or a voiceover alone (an MP3, or a video with no picture), she makes a finished short-form edit in one of her templates, and she changes the edits she made. A project she edited shows an `aiEditTemplate` starting with `ref:` in `get_project`. She does not change other projects; for captions alone, use the `caption-video` skill. She edits the user's own footage and does not make AI-generated video.
 
 ## A new edit
 
