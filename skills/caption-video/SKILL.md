@@ -1,6 +1,6 @@
 ---
 name: caption-video
-description: Add animated captions to a video file the user sends through an upload link, or edit an attached talking video with Iris. Use when the user wants captions or subtitles on a video, wants a clip made ready to post, or asks to change and re-export an existing project. Direct video-file URLs are not supported by this MCP connector.
+description: Add animated captions to a video file the user sends through an upload link, or edit an attached talking video with Iris. Use when the user wants captions or subtitles on a video, wants a clip made ready to post, or asks to change and re-export an existing project. Captions alone need the video file itself; Iris can also start from a public video link.
 ---
 
 # Caption a video
