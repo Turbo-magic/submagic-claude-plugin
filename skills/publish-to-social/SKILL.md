@@ -10,7 +10,7 @@ Publishing sends the video out of Submagic, publicly, from the user's own accoun
 ## What has to be true first
 
 - The project is finished and exported: `wait_for_project` returned a `downloadUrl`. `get_project` shows its status.
-- The platforms, and when: now, or a `scheduledFor` time in UTC ending in Z (convert from the user's time zone, and ask which one if you do not know).
+- The platforms, and when: now, or a `scheduledFor` time in UTC ending in Z (convert from the user's time zone, and ask which one if you do not know). When the user asks what time is best, or wants to schedule without naming one, `get_best_times_to_post` gives two: from their own audience, or general ones for the network when they have too few posts to tell (`basis`). Say which they are.
 - The text for each post, which the user has seen. When they did not give it, write it from what the video is about and show it before posting.
 
 ## What each platform needs
@@ -29,6 +29,6 @@ A user can have several publishing profiles (brands), each with its own accounts
 
 ## One call
 
-Send every platform of a profile in one `publish_project` call. A retry posts again, so if the call fails or times out, do not repeat it: look in `list_published_projects` first and tell the user what you found. When a platform has no connected account, say so and point the user to the publishing dashboard in Submagic to connect it.
+Send every platform of a profile in one `publish_project` call. A retry posts again, so if the call fails or times out, do not repeat it: look in `list_published_projects` first and tell the user what you found. When a platform has no connected account, call `connect_social_account` with that `platform`: it shows the user a card, or a link, that opens Submagic on that network's sign-in. The user signs in there themselves. Post once `list_profiles` shows the account.
 
 When it is done, tell the user what was posted or scheduled, where, and when. A scheduled post that is not out yet can be moved to another time with `reschedule_publication` (its `id` and the new `scheduledFor`, in UTC), or cancelled with `cancel_publication`, when the user asks; to change its text, cancel it and publish again. The `weekly-performance-report` skill shows how it did later.
