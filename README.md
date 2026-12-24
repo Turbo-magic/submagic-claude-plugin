@@ -8,7 +8,7 @@ The plugin connects Claude to Submagic and adds skills that teach it how to use 
 
 | Skill | What it does |
 | --- | --- |
-| `edit-with-iris` | Has Iris, Submagic's AI video editor, edit a video from a link in the style you pick, or asks her for changes to a video she edited (music, b-roll, captions, cuts and more), then hands back the file. |
+| `edit-with-iris` | Has Iris, Submagic's AI video editor, edit a video from a link, or several videos, photos and a song from your device, in the style you pick, or asks her for changes to a video she edited (music, b-roll, captions, cuts and more), then hands back the file. |
 | `caption-video` | Adds animated captions to a video you share as a link, or send from your device, and hands back the finished file. It also changes and re-exports a project that exists. |
 | `repurpose-youtube` | Turns a YouTube video into several short clips with Magic Clips. |
 | `brand-consistency` | Reads your brand kit and keeps your videos on brand, and says what it could and could not match. |
